@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Hugging Face export and Trainer checkpoints
+/bert-base-uncased-sentiment-model/
+/bert_base_train_dir/
